@@ -1,0 +1,3 @@
+interface:
+  display_name: "文件夹自动交接"
+  short_description: "在普通文件夹或项目中核对进度、保存证据，支持 Codex 与 WorkBuddy 双向续接"
